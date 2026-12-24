@@ -5022,9 +5022,13 @@ function viewTaskDrawer() {
   const editable = canEditDetails(task);
   // Keep the current assignee selectable even when they are no longer on the active team. Without this the select
   // falls back to its first option (Amr) and pressing Save silently reassigns the task.
+  // An empty assignee needs its own selected option too, otherwise the select shows the first active person and
+  // Save assigns the task to them even though nobody touched the field.
   const assignees = people();
-  const keepAssignee = task.who && !assignees.some((p) => p.name === task.who);
+  const noAssignee = !String(task.who || "").trim();
+  const keepAssignee = !noAssignee && !assignees.some((p) => p.name === task.who);
   const who = $("select", { disabled: !editable }, [
+    noAssignee ? $("option", { value: task.who || "", selected: true }, "Unassigned") : null,
     keepAssignee
       ? $("option", { value: task.who, selected: true }, assignees.some((p) => samePerson(p.name, task.who)) ? task.who : `${task.who} (not active)`)
       : null,
@@ -5076,7 +5080,8 @@ function viewTaskDrawer() {
             close();
             return;
           }
-          task.who = who.value;
+          // Only write the assignee when the user actually picked someone else; keeps empty/legacy values byte-identical.
+          if (who.value !== (task.who || "")) task.who = who.value;
           task.space = space.value;
           task.project = project.value;
           task.title = title.value.trim();
