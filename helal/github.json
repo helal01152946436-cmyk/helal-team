@@ -1,8 +1,8 @@
 {
-  "owner": "engamribrahemm",
+  "owner": "helal01152946436-cmyk",
   "repo": "helal-team",
   "branch": "main",
-  "pages_url": "https://engamribrahemm.github.io/helal-team/",
+  "pages_url": "https://helal01152946436-cmyk.github.io/helal-team/",
   "database": [
     "helal/team.json",
     "helal/auth.json",
@@ -13,7 +13,5 @@
     "helal/hr.json",
     "helal/attendance.json"
   ],
-  "note": "GitHub JSON in this repo is the Helal database. The write key is not stored in this public file. Each browser stores it locally after Connect.",
-  "write_prefix": "ghp_",
-  "write_key": "aGZIe1OWJkbWBtSl1jaae6MP3PCgMZ4fw6ZA"
+  "note": "GitHub JSON in this repo is the Helal database. The board saves with a fine-grained key limited to this one repository (Contents: read and write)."
 }

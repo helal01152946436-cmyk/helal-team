@@ -369,7 +369,7 @@ function cairoTime() {
 function repoInfo() {
   const cfg = state.githubCfg || {};
   return {
-    owner: cfg.owner || "engamribrahemm",
+    owner: cfg.owner || "helal01152946436-cmyk",
     repo: cfg.repo || "helal-team",
     branch: cfg.branch || "main",
   };
@@ -442,7 +442,7 @@ function isBoardKey(token) {
 async function connectDatabase(token) {
   const clean = String(token || "").trim();
   if (!isBoardKey(clean)) {
-    state.connectError = "Paste the GitHub key that starts with ghp_. Not the Helal password.";
+    state.connectError = "Paste the GitHub key that starts with github_pat_ (or ghp_). Not the Helal password.";
     render();
     return;
   }
@@ -2831,7 +2831,7 @@ function banner() {
 function viewConnectBanner() {
   const key = $("input", {
     type: "password",
-    placeholder: "ghp_…",
+    placeholder: "github_pat_…",
     autocomplete: "off",
   });
   return $("div", { class: "banner warn connect-box" }, [
@@ -2840,11 +2840,11 @@ function viewConnectBanner() {
       ? $("p", { class: "muted" }, [
         "Open ",
         $("a", {
-          href: "https://github.com/settings/tokens/new?scopes=public_repo&description=Helal%20board",
+          href: "https://github.com/settings/personal-access-tokens/new?name=Helal%20board&description=Helal%20team%20board%20saves&expires_in=none&contents=write",
           target: "_blank",
           rel: "noreferrer",
         }, "this link"),
-        " while logged in as engamribrahemm. Check public_repo. Set Expiration to No expiration — a 30-day key is what just expired. Generate, copy the ghp_ value, paste it here. Do not paste your Helal login password.",
+        " while logged in as helal01152946436-cmyk. Under Repository access choose Only select repositories, then helal-team. Keep Contents = Read and write and set Expiration to No expiration. Generate, copy the github_pat_ value, paste it here. Do not paste your Helal login password.",
       ])
       : $("p", { class: "muted" }, "Ask Amr to reconnect the board. Do not paste your Helal login password here."),
     $("form", {

@@ -9,7 +9,7 @@ Amr owns Helal. This Cursor project is HQ. He sends project overviews and daily 
 
 ## Live database — never local-only
 
-GitHub repo `engamribrahemm/helal-team` is the Helal database. The live board at GitHub Pages reads those files. When Amr asks for any edit (clients, permissions, tasks, people, Drive links, board behavior), it is not done until it is on GitHub `main` for the whole team.
+GitHub repo `helal01152946436-cmyk/helal-team` is the Helal database. The live board at GitHub Pages reads those files. When Amr asks for any edit (clients, permissions, tasks, people, Drive links, board behavior), it is not done until it is on GitHub `main` for the whole team.
 
 1. Change the matching `helal/*.json` and/or `app.js`.
 2. Commit and push to `origin/main`. Pull first if the board wrote newer task/report/attendance files.
