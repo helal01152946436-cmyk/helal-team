@@ -5039,7 +5039,8 @@ function viewTaskDrawer() {
       $("p", { class: "muted" }, editable
         ? `Created by ${task.created_by || "Helal"}. You can edit this brief. Saving sets Created by to you.`
         : `Only ${task.created_by || "the creator"} can edit the brief. You can still move status.`),
-      (() => {
+      // Spread, do not nest: $() flattens one level only, so a nested array is printed as text ("[object HTMLDivElement]").
+      ...(() => {
         const times = taskStageTimes(task);
         return [
           times.progressMins > 0
