@@ -134,7 +134,8 @@
     "t-20261203-seif-mx0wsqsv",
     "t-20261208-seif-mx8zrv4m",
     "t-20261210-seif-mx0wznyq",
-    "t-20261227-gehad-helal-mxky9wtr"
+    "t-20261227-gehad-helal-mxky9wtr",
+    "t-20261224-moamen-my1ug5rq"
   ],
   "statuses": [
     "To do",
@@ -840,7 +841,7 @@
       "frozen_at": "2026-12-01T10:54:33.554Z"
     },
     "2026-12": {
-      "updated_at": "2026-12-24T17:37:21.179Z",
+      "updated_at": "2026-12-24T17:37:39.750Z",
       "people": {
         "Amr": {
           "open": 0,
@@ -863,9 +864,9 @@
           "live": 0
         },
         "Moamen": {
-          "open": 1,
+          "open": 0,
           "todo": 0,
-          "progress": 1,
+          "progress": 0,
           "review": 0,
           "overdue": 0,
           "done": 0,
@@ -889,8 +890,8 @@
           "review": 3,
           "overdue": 5,
           "done": 2,
-          "hours": 208.2738261111111,
-          "live": 194.25
+          "hours": 208.28215944444446,
+          "live": 194.26666666666668
         },
         "Nouran": {
           "open": 0,
@@ -906,7 +907,7 @@
       "time": {
         "avgTodo": 35779,
         "avgProgress": 1742,
-        "open": 16
+        "open": 15
       },
       "hr": {
         "people": {
@@ -11827,29 +11828,6 @@
           "done_month": "2026-12",
           "done_by": "Gehad Helal",
           "delivered_on": "2026-12-16"
-        },
-        {
-          "id": "t-20261224-moamen-my1ug5rq",
-          "who": "Moamen",
-          "space": "Social",
-          "project": "",
-          "title": "TEST - Save verification - remove",
-          "notes": "Test note for save verification",
-          "due": "2026-12-24",
-          "status": "In progress",
-          "drive": "https://drive.google.com/drive/folders/15HKsA2xyjhiJGh19ty4yWrlhdqSgHVoU?usp=sharing",
-          "drive_missing": false,
-          "assigned_at": "2026-12-24",
-          "month": "2026-12",
-          "created_by": "Moamen",
-          "created_at": "2026-12-24T17:36:58.170Z",
-          "updated_at": "2026-12-24T17:37:21.153Z",
-          "updated_by": "Moamen",
-          "revisions": 0,
-          "first_progress_at": "2026-12-24T17:37:21.153Z",
-          "progress_started_at": "2026-12-24T17:37:21.153Z",
-          "time_log": [],
-          "start_on": "2026-12-24"
         }
       ]
     },
