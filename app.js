@@ -5020,7 +5020,16 @@ function viewTaskDrawer() {
   const task = findTask(state.openTaskId);
   if (!task) return null;
   const editable = canEditDetails(task);
-  const who = $("select", { disabled: !editable }, people().map((p) => $("option", { value: p.name, selected: p.name === task.who }, p.name)));
+  // Keep the current assignee selectable even when they are no longer on the active team. Without this the select
+  // falls back to its first option (Amr) and pressing Save silently reassigns the task.
+  const assignees = people();
+  const keepAssignee = task.who && !assignees.some((p) => p.name === task.who);
+  const who = $("select", { disabled: !editable }, [
+    keepAssignee
+      ? $("option", { value: task.who, selected: true }, assignees.some((p) => samePerson(p.name, task.who)) ? task.who : `${task.who} (not active)`)
+      : null,
+    ...assignees.map((p) => $("option", { value: p.name, selected: p.name === task.who }, p.name)),
+  ]);
   const space = $("select", { disabled: !editable }, SPACES.map((s) => $("option", { value: s, selected: s === task.space }, s)));
   const project = $("select", { disabled: !editable }, [
     $("option", { value: "" }, "No client"),
