@@ -13,7 +13,5 @@
     "helal/hr.json",
     "helal/attendance.json"
   ],
-  "note": "GitHub JSON in this repo is the Helal database. The board saves with a fine-grained key limited to this one repository (Contents: read and write).",
-  "write_prefix": "github_pat_",
-  "write_key": "11CRURUBA0tTju0kp5rwtw_J9x1dHF0BXHx305y61dH8aZIzoHF3KU1cKCyHoWZnx7STP57FYEcHaGXBhv"
+  "note": "GitHub JSON in this repo is the Helal database. The write key is not stored in this public file. Each browser stores it locally after Connect."
 }
